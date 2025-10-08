@@ -4,106 +4,130 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <!-- NAV BAR -->
     <header>
-        <h2>Ekanem's Portfolio</h2>
-            <nav>
+        <div class="container">
+            <div class="logo">
+                <a href="#">E</a>
+                <h2>EKANEM</h2>     
+            </div>
+            <nav class="navigation">
                 <ul>
                     <li>
-                        <a href="home">Home</a>
+                        <a id="home">Home</a>
                     </li>
                     <li>
-                        <a href="about">About</a>
+                        <a id="about">About</a>
                     </li>
                     <li>
-                        <a href="work">Work</a>
+                        <a id="work">Work</a>
                     </li>
                     <li>
-                        <a href="resume">resume</a>
+                        <a id="resume">Resume</a>
                     </li>
                     <li>
-                        <a href="contact">contact</a>
+                        <a id="contact">Contact</a>
                     </li>
                 </ul>
             </nav>
+        </div>
     </header>
     <!-- HOME SECTION -->
     <main>
         <section id="home">
-            <h3>HOME</h3>
-                <p>Hello, I am Ekanem Daniel! Welcome to my Portfolio which i built with HTML forms</p>
+                <h1> Hello, I'm Ekanem Daniel!</h1> <p>Welcome to my Portfolio which i built with HTML forms. I am passionate about web development and eager to showcase my projects and skills.
+                    On this page, you'll find information about my background, the projects I've worked on, and my technical skills. 
+                    Feel free to explore each section to learn more about me and my journey as a web developer.
+                    If you'd like to connect or have any questions, please use the contact form below. Thank you for visiting!</p>
+                    <img src="./asset/dhany.png"
+                         height="400"
+                         >
+                    <a href="#">Connect</a>
         </section>
     <!-- ABOUT SECTION -->
         <section id="about">
-            <h3>ABOUT</h3>
-                <p>I am a web development student with GOMYCODE</p>
+            <div class="image">
+                <img src="./asset/dhany.png"
+                     height="400">
+            </div>
+                <div class="word">
+                    <h2>I am a Web Developer Student With GOMYCODE.</h2> <p>I enjoy learning new technologies and building creative web projects. My goal is to become a proficient 
+                        full-stack developer and contribute to impactful digital solutions. Having knowledge on HTML & CSS, i am able to build and design a web page. In a few month, 
+                        i'll be better with Javascript in order to get implimentations into web pages and have them on proficient functionnalities. </p>
+                </div>
+    
         </section>
     <!-- WORK SECTION -->
-        <section id="work">
-            <h3>WORK</h3>
-                <ul>
-                    <li>
-                        Project 1: Using Git to push Projects
-                    </li>
-                    <li>
-                        Project 2: Resturant  menu
-                    </li>
-                    <li>
-                        Project 3: Building a Portfolio page
-                    </li>
-                </ul>
-                <p>A few other works i have practised on are seen below</p>
-    <!-- video -->          
-            <h4>Adding videos to web page:<h4>
-                <video
-                    width="300"
-                    height="200" controls
-                    src= "./asset/video.mp4"
-                    type="video/mp4"
-                >Your browser does not support the tag"
-                </video>
-    <!-- photo -->
-            <h4>Adding images to web page:<h4>
-                <img src="https://images.unsplash.com/photo-1758528851112-0d2dae1870c4?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
-                    alt="photo" 
-                    width="300" 
-                    height="200"
-                >
-        </section>
+    <section id="work">
+        <div class="write">
+            <h3>WORK PROCESS</h3>
+                <p>My Web development work process begins with careful planning and research to understand the purpose of a project and the needs of its users.
+                    Once i have a clear direction, i move on to design the layouts and appearance of the website, focusing on creating a clean, responsive and visually appealing interface. 
+                    I then begin the development stage, writing structured HTML, styling with CSS and adding interactivity with Javascript to bring the design to life.
+                    After building the core structure, i test the website across diffrent devices and browsers to ensure it performss smoothly and looks consistent everywhere.
+                </p>
+                    <ul>
+                        <li>
+                            <h4>PROJECT 1:</h4> Using Git to push Projects. Git is a version controls
+                            system that helps developers track changes and collaborate on projects.
+                            To push a project means uploading your local code to a remote repository.
+                        </li>
+                        <li>
+                            <h4>PROJECT 2:</h4> Resturant menu. Here i built a menu with html where people get to select any 
+                            of their varieties of meal be it appetizer, main course meal or deserts.
+                        </li>
+                        <li>
+                            <h4>PROJECT 3:</h4> Building a Portfolio page.
+                        </li>
+                    </ul>
+        </div>
+            
+    </section>
         
     <!-- RESUME SECTION -->
         <section id="resume">
-            <h3>RESUME</h3>
             <table border="1">
                 <tr>
                     <th>SKILLS</th>
                     <th>EXPERIENCE</th>
+                    <th>DURATION</th>
                 </tr>
                 <tr>
                     <td>HTML</td>
                     <td>Internship at GOMYCODE</td>
+                    <td>One Month</td>
                 </tr>
                 <tr>
                     <td>Git, GitHb</td>
-                    <td>Intern at GOMYCODE</td>
+                    <td>Internship at GOMYCODE</td>
+                    <td>One Month</td>
                 </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Internship at GOMYCODE</td>
+                    <td>One Month</td>
             </table>
         </section>
+
     <!-- CONTACT SECTION -->
-        <section id="contact">
-            <h3>CONTACT</h3>
-                <form>
-                    <input type="text" placeholder="Full Name"> <br>
-                    <input type="email" placeholder="Email"> <br>
-                    <input type="tel" placeholder="Phone Number"> <br>
-                    <input type="submit" value="Send">
-                </form>
+        <form>
+            <section id="contact">
+                <div class="basic">
+                <h3>CONTACT</h3>
+                <p>For further enquire, do well to submit the required information</p>
+                </div>
+                        <input type="text" placeholder="Full Name">
+                        <input type="email" placeholder="Email">
+                        <input type="tel" placeholder="Phone Number"> 
+                        <button type="button">Submit</button>
+        
         </section>
+    </form>
     </main>
     <aside>
-        <h3>Related Links</h3>
             <a href="https://github.com/Dhanyscript">GitHub</a>
     </aside>
     <footer>
